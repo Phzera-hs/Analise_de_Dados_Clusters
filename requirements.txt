@@ -1,0 +1,12 @@
+# ============================================
+# Projeto: Análise Completa de Proteínas
+# Arquivo: dependencies.txt
+# Autor: Pedro Santos
+# Descrição: Lista de bibliotecas necessárias
+# ============================================
+
+numpy==1.26.4
+pandas==2.2.2
+matplotlib==3.9.2
+seaborn==0.13.2
+scikit-learn==1.5.2
